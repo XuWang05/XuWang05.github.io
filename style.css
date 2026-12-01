@@ -363,10 +363,6 @@ img {
   transition: border-color 200ms ease, background-color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
 }
 
-.paper-box--text {
-  grid-template-columns: minmax(0, 1fr);
-}
-
 .paper-thumb {
   display: flex;
   align-items: center;
