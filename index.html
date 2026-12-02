@@ -9,7 +9,7 @@
   <meta property="og:image" content="https://xuwang05.github.io/assets/images/xu-wang-hero.jpg?v=20260824">
   <link rel="icon" href="/assets/images/xu-wang-hero.jpg?v=20260827" type="image/jpeg">
   <link rel="apple-touch-icon" href="/assets/images/xu-wang-hero.jpg?v=20260827">
-  <link rel="stylesheet" href="style.css?v=20261202.1">
+  <link rel="stylesheet" href="style.css?v=20261202.2">
   <title>Xu Wang</title>
 </head>
 <body>
@@ -26,9 +26,9 @@
       </div>
 
       <nav class="side-nav" aria-label="Page navigation">
+        <a href="#news">News</a>
         <a href="#about">About</a>
         <a href="#research">Research</a>
-        <a href="#news">News</a>
         <a href="#publications">Publications</a>
       </nav>
 
@@ -40,15 +40,53 @@
     </aside>
 
     <main class="content">
+      <section id="news" class="section-block news">
+        <div class="section-heading">
+          <p class="section-label">News</p>
+          <p class="section-aside">Latest updates</p>
+        </div>
+        <ul class="news-list">
+          <li>
+            <time datetime="2026-12">2026.12</time>
+            <div class="news-summary">
+              <span class="news-emoji" aria-hidden="true">🎉</span>
+              <span><strong>AAAI 2027</strong> <span class="news-badge">New</span> — One first-author paper accepted.</span>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-08">2026.08</time>
+            <div class="news-summary">
+              <span class="news-emoji" aria-hidden="true">🎉</span>
+              <span><strong>IEEE ICDM 2026</strong> — Two papers accepted.</span>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-05">2026.05</time>
+            <div class="news-summary">
+              <span class="news-emoji" aria-hidden="true">🎉</span>
+              <span><strong>ACM KDD 2026</strong> — One paper accepted.</span>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-03">2026.03</time>
+            <div class="news-summary">
+              <span class="news-emoji" aria-hidden="true">🎉</span>
+              <span><strong>Knowledge-Based Systems</strong> — One first-author paper accepted.</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+
       <section id="about" class="intro section-block">
-        <h2 class="section-label">About</h2>
-        <p class="intro-text">I am an undergraduate student at <strong>Shandong University</strong> studying computer science. My research focuses on <strong>multimodal graph learning and graph foundation models</strong>.</p>
+        <p class="section-label">About</p>
+        <p class="intro-text">I am an undergraduate student at <strong>Shandong University</strong> studying computer science. My research focuses on multimodal graph learning and graph foundation models.</p>
         <p>I study how graph structure interacts with text and image representations, with recent work on modality alignment, representation influence, and out-of-distribution detection.</p>
       </section>
 
       <section id="research" class="section-block">
         <div class="section-heading">
-          <h2 class="section-label">Research</h2>
+          <p class="section-label">Research</p>
+          <p class="section-aside">Current interests</p>
         </div>
         <ul class="research-list">
           <li>Multimodal graph learning</li>
@@ -58,21 +96,10 @@
         </ul>
       </section>
 
-      <section id="news" class="section-block news">
-        <div class="section-heading">
-          <h2 class="section-label">News</h2>
-        </div>
-        <ul class="news-list">
-          <li><time datetime="2026-12">2026.12</time><span class="news-text"><strong>AAAI 2027</strong> — One first-author paper accepted.</span></li>
-          <li><time datetime="2026-08">2026.08</time><span class="news-text"><strong>IEEE ICDM 2026</strong> — Two papers accepted.</span></li>
-          <li><time datetime="2026-05">2026.05</time><span class="news-text"><strong>ACM KDD 2026</strong> — One paper accepted.</span></li>
-          <li><time datetime="2026-03">2026.03</time><span class="news-text"><strong>Knowledge-Based Systems</strong> — One first-author paper accepted.</span></li>
-        </ul>
-      </section>
-
       <section id="publications" class="section-block">
         <div class="section-heading">
           <h2 class="section-label">Publications</h2>
+          <p class="section-aside">Selected work</p>
         </div>
 
         <section class="paper-list" aria-labelledby="first-author-papers">
@@ -86,11 +113,11 @@
               </picture>
             </a>
             <div class="paper-info">
+              <div class="paper-line"><span class="venue">AAAI 2027 · CCF-A</span><time datetime="2026-12">2026.12</time><span class="paper-role paper-role--first">Accepted · First author</span></div>
               <h4>Measuring the Influence of Modality-Specific Node Representations on Graphs</h4>
               <p class="authors"><strong>Xu Wang</strong>, Xunkai Li, Yinlin Zhu, Rong-Hua Li</p>
-              <div class="paper-line"><span class="venue">AAAI 2027 · CCF-A</span><time datetime="2026-12">2026.12</time><span class="paper-role paper-role--first">Accepted · First author</span></div>
               <p class="paper-description">MoGI measures how text and image node representations influence predictions at the source and nearby nodes in a multimodal graph.</p>
-              <div class="paper-links"><a href="https://arxiv.org/abs/2610.23863" target="_blank" rel="noreferrer">Read on arXiv <span aria-hidden="true">↗</span></a></div>
+              <div class="paper-links"><a href="https://arxiv.org/abs/2610.23863" target="_blank" rel="noreferrer">arXiv ↗</a></div>
             </div>
           </article>
 
@@ -103,16 +130,16 @@
               </picture>
             </a>
             <div class="paper-info">
-              <h4>Towards Effective Few-Shot OOD Detection for Text-Attributed Graphs via Topology-Text Consensus Modeling</h4>
-              <p class="authors"><strong>Xu Wang</strong>, Yinlin Zhu, Xunkai Li, Meixia Qu, Wenyu Wang</p>
               <div class="paper-line">
                 <span class="venue">Knowledge-Based Systems</span>
                 <time datetime="2026-03">2026.03</time>
                 <span class="paper-role paper-role--first">First author</span>
                 <span class="paper-ranking" title="2026 JCR release: Q1 in Computer Science, Artificial Intelligence. 2025 CAS journal ranking: Zone 1 in the broad Computer Science category.">JCR Q1 · CAS Zone 1 (2025)</span>
               </div>
+              <h4>Towards Effective Few-Shot OOD Detection for Text-Attributed Graphs via Topology-Text Consensus Modeling</h4>
+              <p class="authors"><strong>Xu Wang</strong>, Yinlin Zhu, Xunkai Li, Meixia Qu, Wenyu Wang</p>
               <p class="paper-description">Topology-text consensus modeling for few-shot OOD detection on text-attributed graphs.</p>
-              <div class="paper-links"><a href="https://doi.org/10.1016/j.knosys.2026.115686" target="_blank" rel="noreferrer">Read the paper <span aria-hidden="true">↗</span></a><a href="https://github.com/XuWang05/TTCM" target="_blank" rel="noreferrer">View the code <span aria-hidden="true">↗</span></a></div>
+              <div class="paper-links"><a href="https://doi.org/10.1016/j.knosys.2026.115686" target="_blank" rel="noreferrer">DOI ↗</a><a href="https://github.com/XuWang05/TTCM" target="_blank" rel="noreferrer">Code ↗</a></div>
             </div>
           </article>
         </section>
@@ -128,11 +155,11 @@
               </picture>
             </a>
             <div class="paper-info">
+              <div class="paper-line"><span class="venue">IEEE ICDM 2026 · CCF-B</span><time datetime="2026-08">2026.08</time><span class="paper-role">Accepted · Second author</span></div>
               <h4>CoMAG: Context-aware Modality-Topology Co-Alignment for Multimodal Attributed Graphs</h4>
               <p class="authors">Sirui Zhang, <strong>Xu Wang</strong>, Zhengyu Wu, Xunkai Li, Hongchao Qin</p>
-              <div class="paper-line"><span class="venue">IEEE ICDM 2026 · CCF-B</span><time datetime="2026-08">2026.08</time><span class="paper-role">Accepted · Second author</span></div>
               <p class="paper-description">Contributed to core module design and the concept and illustration of the method framework.</p>
-              <div class="paper-links"><a href="https://arxiv.org/abs/2606.14172" target="_blank" rel="noreferrer">Read on arXiv <span aria-hidden="true">↗</span></a></div>
+              <div class="paper-links"><a href="https://arxiv.org/abs/2606.14172" target="_blank" rel="noreferrer">arXiv ↗</a></div>
             </div>
           </article>
 
@@ -145,11 +172,11 @@
               </picture>
             </a>
             <div class="paper-info">
+              <div class="paper-line"><span class="venue">IEEE ICDM 2026 · CCF-B</span><time datetime="2026-08">2026.08</time><span class="paper-role">Accepted · Second author</span></div>
               <h4>SMGFM: Spectral Multimodal Graph Pretraining for Multimodal-Attributed Graphs</h4>
               <p class="authors">Zhengyu Wu, <strong>Xu Wang</strong>, Hongchao Qin, Xunkai Li, Guang Zeng, Rong-Hua Li, Guoren Wang</p>
-              <div class="paper-line"><span class="venue">IEEE ICDM 2026 · CCF-B</span><time datetime="2026-08">2026.08</time><span class="paper-role">Accepted · Second author</span></div>
               <p class="paper-description">Contributed to core module design and the concept and illustration of the method framework.</p>
-              <div class="paper-links"><a href="https://arxiv.org/abs/2606.12867" target="_blank" rel="noreferrer">Read on arXiv <span aria-hidden="true">↗</span></a></div>
+              <div class="paper-links"><a href="https://arxiv.org/abs/2606.12867" target="_blank" rel="noreferrer">arXiv ↗</a></div>
             </div>
           </article>
 
@@ -162,11 +189,11 @@
               </picture>
             </a>
             <div class="paper-info">
+              <div class="paper-line"><span class="venue">ACM KDD 2026 · CCF-A</span><time datetime="2026-05">2026.05</time><span class="paper-role">Third author</span></div>
               <h4>Both Topology and Text Matter: Revisiting LLM-guided Out-of-Distribution Detection on Text-attributed Graphs</h4>
               <p class="authors">Yinlin Zhu, Di Wu, <strong>Xu Wang</strong>, Guocong Quan, Miao Hu</p>
-              <div class="paper-line"><span class="venue">ACM KDD 2026 · CCF-A</span><time datetime="2026-05">2026.05</time><span class="paper-role">Third author</span></div>
               <p class="paper-description">Topology-text representation alignment and consensus-driven OOD exposure with LLM guidance.</p>
-              <div class="paper-links"><a href="https://doi.org/10.1145/3770855.3817900" target="_blank" rel="noreferrer">Read the paper <span aria-hidden="true">↗</span></a></div>
+              <div class="paper-links"><a href="https://doi.org/10.1145/3770855.3817900" target="_blank" rel="noreferrer">DOI ↗</a></div>
             </div>
           </article>
         </section>
