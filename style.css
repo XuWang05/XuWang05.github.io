@@ -351,6 +351,20 @@ img {
   gap: 20px;
 }
 
+.paper-list + .paper-list {
+  margin-top: 34px;
+  border-top: 1px solid var(--line);
+  padding-top: 26px;
+}
+
+.paper-group-heading {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 660;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+
 .paper-box {
   display: grid;
   grid-template-columns: minmax(420px, 1.08fr) minmax(0, 0.92fr);
@@ -404,18 +418,23 @@ img {
 }
 
 .paper-line .venue,
+.paper-line .paper-ranking,
 .paper-line time,
-.paper-line > span:not(.venue) {
+.paper-line .paper-role {
   border-radius: 999px;
   padding: 4px 9px;
   font-weight: 700;
   line-height: 1.35;
 }
 
-.paper-line .venue {
+.paper-line .venue,
+.paper-line .paper-ranking {
   border: 1px solid rgba(166, 79, 11, 0.14);
-  background: var(--venue-soft);
   color: var(--venue);
+}
+
+.paper-line .venue {
+  background: var(--venue-soft);
 }
 
 .paper-line time {
@@ -425,13 +444,19 @@ img {
   font-variant-numeric: tabular-nums;
 }
 
-.paper-line > span:not(.venue) {
+.paper-line .paper-role {
   border: 1px solid var(--line-soft);
   background: #f2f2f5;
   color: var(--secondary);
 }
 
-.paper-info h2 {
+.paper-line .paper-role--first {
+  border-color: #cde5d9;
+  background: #e7f4ed;
+  color: #196346;
+}
+
+.paper-info h4 {
   margin: 13px 0 9px;
   color: var(--ink);
   font-size: clamp(19px, 1.45vw, 21px);
@@ -806,6 +831,16 @@ img {
     gap: 15px;
   }
 
+  .paper-list + .paper-list {
+    margin-top: 26px;
+    padding-top: 20px;
+  }
+
+  .paper-group-heading {
+    padding-inline: 8px;
+    font-size: 16px;
+  }
+
   .paper-box {
     gap: 17px;
     border-radius: 17px;
@@ -827,12 +862,13 @@ img {
   }
 
   .paper-line .venue,
+  .paper-line .paper-ranking,
   .paper-line time,
-  .paper-line > span:not(.venue) {
+  .paper-line .paper-role {
     padding: 4px 7px;
   }
 
-  .paper-info h2 {
+  .paper-info h4 {
     margin-top: 11px;
     font-size: 18.5px;
     line-height: 1.3;
